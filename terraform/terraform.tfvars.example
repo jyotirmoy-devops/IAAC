@@ -1,0 +1,6 @@
+# Example overrides for teaching
+project     = "terraform-class"
+environment = "lab"
+region      = "us-east-1"
+create_ec2  = true
+create_s3   = true
